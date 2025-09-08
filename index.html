@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyAnimeStream</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+</head>
+<body class="bg-dark text-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">AniVerse</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Search</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Genres</a>
+            <ul class="dropdown-menu dropdown-menu-dark">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Romance</a></li>
+              <li><a class="dropdown-item" href="#">Fantasy</a></li>
+              <li><a class="dropdown-item" href="#">Sci-Fi</a></li>
+              <li><a class="dropdown-item" href="#">Comedy</a></li>
+              <li><a class="dropdown-item" href="#">Drama</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#">My List</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Suggestion -->
+<div class="container mt-4">
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active hero-slide" data-bg="img/86-Eighty-Six.jpg">
+        <div class="carousel-caption text-start">
+          <h1>86</h1>
+          <p>New Season Coming Soon</p>
+          <a class="btn btn-primary" href="#">Remind Me</a>
+        </div>
+      </div>
+      <div class="carousel-item hero-slide" data-bg="img/Suzume.webp">
+        <div class="carousel-caption text-start">
+          <h1>Suzume</h1>
+          <p>Movie Available</p>
+          <a class="btn btn-primary" href="#">Watch Now</a>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</div>
+
+  <div class="container my-5">
+    <div class="row">
+
+      <!-- Trending -->
+      <div class="col-lg-9 col-md-12 mb-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="mb-0">Trending Now</h2>
+          <a href="#" class="text-light">View All →</a>
+        </div>
+        <div class="row g-3">
+         
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/lotm-anime.jpg" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">Lord of the Mysteries</h6><div class="tags mb-1"><span class="badge bg-secondary">Mystery</span><span class="badge bg-secondary">Series</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/Eighty Six.jpg" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">Eighty Six</h6>
+              <div class="tags mb-1"><span class="badge bg-secondary">Mecha</span><span class="badge bg-secondary">Series</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+           </div>
+
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/Frieren.jpg" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">Frieren: Beyond Journey's End</h6>
+              <div class="tags mb-1"><span class="badge bg-secondary">Adventure</span><span class="badge bg-secondary">Series</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/Fate-Zero.jpg" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">Fate: Zero</h6>
+              <div class="tags mb-1"><span class="badge bg-secondary">Action</span><span class="badge bg-secondary">Series</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/Op.jpeg" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">One Piece</h6>
+              <div class="tags mb-1"><span class="badge bg-secondary">Action</span><span class="badge bg-secondary">Series</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/AD.jpg" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">Apothecary Diaries</h6>
+              <div class="tags mb-1"><span class="badge bg-secondary">Drama</span><span class="badge bg-secondary">Series</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/Your Name.jpg" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">Your Name</h6>
+              <div class="tags mb-1"><span class="badge bg-secondary">Romance</span><span class="badge bg-secondary">Movie</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/Fate-SN.jpg" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">Fate: Stay Night</h6>
+              <div class="tags mb-1"><span class="badge bg-secondary">Action</span><span class="badge bg-secondary">Series</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/VE.jpg" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">Violet Evergarden</h6>
+              <div class="tags mb-1"><span class="badge bg-secondary">Action</span><span class="badge bg-secondary">Series</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/Oregairu.webp" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">Oregairu</h6>
+              <div class="tags mb-1"><span class="badge bg-secondary">Romance</span><span class="badge bg-secondary">Series</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/KS.jpeg" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">Konosuba</h6>
+              <div class="tags mb-1"><span class="badge bg-secondary">Comedy</span><span class="badge bg-secondary">Series</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-4"><div class="anime-card">
+            <img src="img/GB.webp" class="img-fluid rounded" alt="Anime"><span class="badge bg-danger position-absolute top-0 start-0 m-2">12/12</span>
+            <div class="anime-overlay p-2"><h6 class="mb-1">Grand Blue</h6>
+              <div class="tags mb-1"><span class="badge bg-secondary">Comedy</span><span class="badge bg-secondary">Series</span></div><small>11 Comments · 9141 Views</small></div>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+
+      <!-- Top Views -->
+      <div class="col-lg-3 col-md-12 mb-4">
+        <div class="text-center mb-3">
+          <h4 class="fw-bold">TOP VIEWS</h4>
+        </div>
+        <div class="top-views-list">
+          <div class="top-view-card mb-3"><img src="img/lotm-anime.jpg" class="img-fluid rounded" alt="Anime 1"><div class="overlay p-2"><h6>Lord of the Mysteries</h6></div></div>
+          <div class="top-view-card mb-3"><img src="img/Eighty Six.jpg" class="img-fluid rounded" alt="Anime 2"><div class="overlay p-2"><h6>Eighty Six</h6></div></div>
+          <div class="top-view-card mb-3"><img src="img/Frieren.jpg" class="img-fluid rounded" alt="Anime 3"><div class="overlay p-2"><h6>Frieren: Beyond Journey's End</h6></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- New Release -->
+<div class="container my-5">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2 class="mb-0">New Release</h2>
+    <a href="#" class="text-light">View All →</a>
+  </div>
+  <div id="newReleaseCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="d-flex justify-content-center">
+          <div class="new-release-card me-3"><img src="img/lotm-anime.jpg" class="img-fluid rounded" alt="Anime"></div>
+          <div class="new-release-card me-3"><img src="img/Eighty Six.jpg" class="img-fluid rounded" alt="Anime"></div>
+          <div class="new-release-card me-3"><img src="img/Fate-Zero.jpg" class="img-fluid rounded" alt="Anime"></div>
+          <div class="new-release-card me-3"><img src="img/IP.jpg" class="img-fluid rounded" alt="Anime"></div>
+          <div class="new-release-card me-3"><img src="img/Frieren.jpg" class="img-fluid rounded" alt="Anime"></div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="d-flex justify-content-center">
+          <div class="new-release-card me-3"><img src="img/Fate-SN.jpg" class="img-fluid rounded" alt="Anime"></div>
+          <div class="new-release-card me-3"><img src="img/AD.jpg" class="img-fluid rounded" alt="Anime"></div>
+          <div class="new-release-card me-3"><img src="img/Op.jpeg" class="img-fluid rounded" alt="Anime"></div>
+          <div class="new-release-card me-3"><img src="img/VE.jpg" class="img-fluid rounded" alt="Anime"></div>
+          <div class="new-release-card me-3"><img src="img/Your Name.jpg" class="img-fluid rounded" alt="Anime"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Btns -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#newReleaseCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#newReleaseCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-black text-center py-4">
+    <p class="mb-1">&copy; 2025 AniVerse</p>
+    <small>
+      <a href="#" class="text-light me-3">About</a>
+      <a href="#" class="text-light me-3">Help</a>
+      <a href="#" class="text-light">Privacy</a>
+    </small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.querySelectorAll('.hero-slide').forEach(slide => {
+      slide.style.background = `url('${slide.getAttribute('data-bg')}') center/cover no-repeat`;
+      slide.style.height = '70vh';
+    });
+  </script>
+</body>
+</html>

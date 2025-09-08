@@ -1,0 +1,265 @@
+body {
+  font-family: 'Anton', sans-serif;
+}
+
+.navbar {
+  padding-top: 1.2rem;
+  padding-bottom: 1.2rem;
+  font-size: 1.8rem; 
+}
+
+.navbar {
+  background-color: #ff4c4c !important; /* Change to a lighter dark gray */
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand,
+.navbar .dropdown-item {
+  color: #fff !important;
+}
+
+.dropdown-menu {
+  background-color: #444;
+}
+
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.nav-link {
+  padding: 0.7rem 1rem;
+  font-size: 1.8rem;
+}
+
+.dropdown-menu {
+  font-size: 1rem;
+  padding: 0.5rem;
+}
+
+.navbar-nav .nav-item {
+  margin-left: 1rem; 
+  margin-right: 1rem; 
+}
+
+@media (max-width: 768px) {
+  .navbar-nav .nav-item {
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .navbar {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  .nav-link {
+    font-size: 1rem;
+    padding: 0.6rem;
+  }
+
+  .navbar-brand {
+    font-size: 1.5rem;
+  }
+}
+
+
+#heroCarousel {
+  margin: 0 5px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.hero-slide {
+  height: 70vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 10px;
+}
+
+.carousel-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.3);
+  color: #fff;
+  font-size: 16px;
+  padding: 20px;
+  text-align: left;
+  border-radius: 0 0 10px 10px;
+}
+
+@media (max-width: 768px) {
+  .carousel-caption {
+    font-size: 14px;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .carousel-caption h1 {
+    font-size: 1.5rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+}
+
+.anime-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 225px;
+  display: flex;
+  flex-direction: column;
+  background: #1c1c1c;
+  margin: 0 auto; 
+}
+
+.anime-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 225 / 316; 
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.anime-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 14px;
+  padding: 5px;
+}
+
+.top-view-card img{
+  border-radius: 8px;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.new-release-card img {
+ width: 225px;
+ height: 316px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.carousel-control-prev-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8' fill='white' class='bi bi-chevron-left' viewBox='0 0 16 16'%3e%3cpath stroke='white' stroke-width='3' fill='none' d='M11 1L4 8l7 7'/%3e%3c/svg%3e");
+  filter: none;
+  transition: box-shadow 0.3s ease, transform 0.1s ease;
+}
+
+.carousel-control-next-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8' fill='white' class='bi bi-chevron-right' viewBox='0 0 16 16'%3e%3cpath stroke='white' stroke-width='3' fill='none' d='M5 1l7 7-7 7'/%3e%3c/svg%3e");
+  filter: none;
+  transition: box-shadow 0.3s ease, transform 0.1s ease;
+}
+
+.carousel-control-prev:hover .carousel-control-prev-icon,
+.carousel-control-next:hover .carousel-control-next-icon {
+  filter: invert(42%) sepia(96%) saturate(7488%) hue-rotate(356deg) brightness(96%) contrast(114%);
+}
+
+.carousel-control-prev:focus,
+.carousel-control-next:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.carousel-control-prev:active .carousel-control-prev-icon,
+.carousel-control-next:active .carousel-control-next-icon {
+  transform: scale(0.9);
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+.btn,
+a.btn {
+  transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.btn:hover,
+a.btn:hover {
+  background-color: #ff4c4c !important; 
+  color: #fff !important;
+}
+
+.btn:active,
+a.btn:active {
+  transform: scale(0.95);
+}
+
+a.text-light:hover {
+  color: #ff4c4c !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.dropdown-item:hover{
+  color: #c90202 !important;
+  transition: color 0.3s ease;
+}
+
+.btn:hover {
+  box-shadow: 0 0 10px rgba(255, 76, 76, 0.7);
+}
+
+.anime-card img,
+.top-view-card img,
+.new-release-card img {
+  transition: transform 0.3s ease;
+}
+
+.anime-card img:hover,
+.top-view-card img:hover,
+.new-release-card img:hover {
+  transform: scale(1.05);
+  z-index: 2;
+}
+
+.anime-card img:hover,
+.top-view-card img:hover,
+.new-release-card img:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+}
+
+@media (max-width: 992px) {
+  .anime-card {
+    max-width: 180px;
+  }
+}
+
+@media (max-width: 768px) {
+  .anime-card {
+    max-width: 150px;
+  }
+}
+
+@media (max-width: 576px) {
+  .anime-card {
+    max-width: 100%;
+  }
+
+  .new-release-card img {
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+  }
+}
+
+
