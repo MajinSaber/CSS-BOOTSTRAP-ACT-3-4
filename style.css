@@ -1,3 +1,21 @@
+/* Make sure the page takes full height */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Push footer to bottom */
+footer {
+  margin-top: auto;
+  background: #000; /* already black */
+  color: #fff;
+  text-align: center;
+  padding: 1rem;
+}
+
+
 body {
   font-family: 'Anton', sans-serif;
 }
@@ -289,17 +307,16 @@ a.text-light:hover {
   border-bottom-right-radius: 8px;
 }
 
-/* Default: full width */
-#newReleaseCarousel {
-  width: 100%;
+#newReleaseCarousel .carousel-item .row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; 
+  gap: 1rem; 
 }
 
-/* On smaller screens (≤ 768px), center it with limited width */
-@media (max-width: 768px) {
-  #newReleaseCarousel {
-    max-width: 400px;   /* adjust size for mobile */
-    margin: 0 auto;     /* center horizontally */
-  }
+#newReleaseCarousel .carousel-item .col-4 {
+  flex: 0 0 auto;   
+  max-width: 200px;  
 }
 
 
