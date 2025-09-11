@@ -262,4 +262,33 @@ a.text-light:hover {
   }
 }
 
+.anime-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.anime-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.anime-card .anime-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(0, 0, 0, 0.7); /* Black transparent overlay */
+  color: #fff;
+  padding: 5px;
+  text-align: center;
+  font-size: 14px;
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+
+
 
