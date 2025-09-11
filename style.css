@@ -277,18 +277,30 @@ a.text-light:hover {
 
 .anime-card .anime-info {
   position: absolute;
-  bottom: 0;
+  bottom: 0; 
   left: 0;
   right: 0;
-  background: rgba(0, 0, 0, 0.7); /* Black transparent overlay */
+  background: rgba(0, 0, 0, 0.8); 
   color: #fff;
-  padding: 5px;
+  padding: 6px 5px; 
   text-align: center;
-  font-size: 14px;
+  font-size: 13px;
   border-bottom-left-radius: 8px;
   border-bottom-right-radius: 8px;
 }
 
+/* Default: full width */
+#newReleaseCarousel {
+  width: 100%;
+}
+
+/* On smaller screens (≤ 768px), center it with limited width */
+@media (max-width: 768px) {
+  #newReleaseCarousel {
+    max-width: 400px;   /* adjust size for mobile */
+    margin: 0 auto;     /* center horizontally */
+  }
+}
 
 
 
